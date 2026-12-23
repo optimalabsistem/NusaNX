@@ -642,7 +642,7 @@ Snapshot synced from the live NusaNX compatibility registry on **2026-12-23** (*
 
 Download official `.ipa` builds and full changelogs from the **Releases** tab of this repository.
 
-- **Latest Release:** **`v0.5` (Build 50)**
+- **Latest Release:** **`v0.5`**
   - Restored Standalone & Split IPA export with device activation lock (1 Standard / 3 Supporter).
   - Major stuttering fix in *The Legend of Zelda: Breath of the Wild* and stability improvements in *Crash Team Racing Nitro-Fueled*.
   - First-run Setup Wizard, revamped grid compatibility browser (`534` verified games), per-game custom touch controller, draggable FPS pill, and `NusaNX v0.5` overlay badge.
@@ -682,8 +682,3 @@ NusaNX is an independent software project and is **not** affiliated with Nintend
 
 Technical inspiration & open-source references: **Ryujinx**, **SPIRV-Cross**, **Atmosphère**, **LibHac**, and **nxnative**.
 
-<div align="center">
-
-<sub>Built for Apple Silicon • Made with ❤️ by the NusaNX Team</sub>
-
-</div>
